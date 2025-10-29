@@ -1,5 +1,6 @@
 {
-  "nwb2bids_version": "v0.5.0-21-gdaf0af8",
+  "nwb2bids_version": "v0.6.0-6-g80df37e",
+  "nwb2bids_branch": "main",
   "limit": null,
   "sessions_converted": 101,
   "total_sessions": 101
