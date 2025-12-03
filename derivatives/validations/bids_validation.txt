@@ -4,7 +4,7 @@
 
 
 		SourceDatasets
-		/dataset_description.json - Field description: Used to specify the locations and relevant attributes of all source datasets.
+		/dataset_description.json - Field description: Used to specify the locations and relevant attributes of all source datasets (BIDS or not).
 Valid keys in each object include `"URL"`, `"DOI"` (see
 [URI](SPEC_ROOT/common-principles.md#uniform-resource-indicator)), and
 `"Version"` with
@@ -89,25 +89,16 @@ the participant_id column found in the participants.tsv file.
 	Please visit https://neurostars.org/search?q=TSV_VALUE_INCORRECT_TYPE for existing conversations about this issue.
 
 	[ERROR] INVALID_ENTITY_LABEL entity label doesn't match format found for files with this suffix
-		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_probes.tsv - entity: ses label: YutaMouse20-140321 pattern: [0-9a-zA-Z+]+
-		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_probes.json - entity: ses label: YutaMouse20-140321 pattern: [0-9a-zA-Z+]+
+		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_channels.json - entity: ses label: YutaMouse20-140321 pattern: [0-9a-zA-Z+]+
+		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_channels.tsv - entity: ses label: YutaMouse20-140321 pattern: [0-9a-zA-Z+]+
 
 		767 more files with the same issue
 
 	Please visit https://neurostars.org/search?q=INVALID_ENTITY_LABEL for existing conversations about this issue.
 
-	[ERROR] REQUIRED_COORDSYSTEM If an electrodes.tsv file is provided, an associated coordsystem.json must also be present.
-
-		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_electrodes.tsv
-		/sub-YutaMouse20/ses-YutaMouse20-140324/ecephys/sub-YutaMouse20_ses-YutaMouse20-140324_electrodes.tsv
-
-		99 more files with the same issue
-
-	Please visit https://neurostars.org/search?q=REQUIRED_COORDSYSTEM for existing conversations about this issue.
-
 
           Summary:                            Available Tasks:        Available Modalities:
-          868 Files, 439 kB                                           microephys           
+          868 Files, 457 kB                                           microephys           
           16 - Subjects 101 - Sessions                                                     
 
 	If you have any questions, please post on https://neurostars.org/tags/bids.
