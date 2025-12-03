@@ -16,10 +16,10 @@ values.
 
 	[WARNING] SIDECAR_KEY_RECOMMENDED A data file's JSON sidecar is missing a key listed as recommended.
 		StimulusPresentation
-		/sub-YutaMouse33/ses-YutaMouse33-150218/ecephys/sub-YutaMouse33_ses-YutaMouse33-150218_events.tsv - Field description: Object containing key-value pairs related to the software used to present
+		/sub-YutaMouse56/ses-YutaMouse56b160913/ecephys/sub-YutaMouse56_ses-YutaMouse56b160913_events.tsv - Field description: Object containing key-value pairs related to the software used to present
 the stimuli during the experiment.
 
-		/sub-YutaMouse33/ses-YutaMouse33-150219/ecephys/sub-YutaMouse33_ses-YutaMouse33-150219_events.tsv - Field description: Object containing key-value pairs related to the software used to present
+		/sub-YutaMouse56/ses-YutaMouse56-160913/ecephys/sub-YutaMouse56_ses-YutaMouse56-160913_events.tsv - Field description: Object containing key-value pairs related to the software used to present
 the stimuli during the experiment.
 
 
@@ -28,38 +28,38 @@ the stimuli during the experiment.
 	Please visit https://neurostars.org/search?q=SIDECAR_KEY_RECOMMENDED for existing conversations about this issue.
 
 	[WARNING] TSV_ADDITIONAL_COLUMNS_UNDEFINED A TSV file has extra columns which are not defined in its associated JSON sidecar
+		tags
+		/sub-YutaMouse56/ses-YutaMouse56b160913/ecephys/sub-YutaMouse56_ses-YutaMouse56b160913_events.tsv
+		/sub-YutaMouse56/ses-YutaMouse56-160913/ecephys/sub-YutaMouse56_ses-YutaMouse56-160913_events.tsv
+
+		59 more files with the same issue
+
 		error_run
-		/sub-YutaMouse33/ses-YutaMouse33-150218/ecephys/sub-YutaMouse33_ses-YutaMouse33-150218_events.tsv
-		/sub-YutaMouse33/ses-YutaMouse33-150219/ecephys/sub-YutaMouse33_ses-YutaMouse33-150219_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161010/ecephys/sub-YutaMouse57_ses-YutaMouse57-161010_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161013/ecephys/sub-YutaMouse57_ses-YutaMouse57-161013_events.tsv
 
 		41 more files with the same issue
 
 		stim_run
-		/sub-YutaMouse33/ses-YutaMouse33-150218/ecephys/sub-YutaMouse33_ses-YutaMouse33-150218_events.tsv
-		/sub-YutaMouse33/ses-YutaMouse33-150219/ecephys/sub-YutaMouse33_ses-YutaMouse33-150219_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161010/ecephys/sub-YutaMouse57_ses-YutaMouse57-161010_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161013/ecephys/sub-YutaMouse57_ses-YutaMouse57-161013_events.tsv
 
 		41 more files with the same issue
 
 		both_visit
-		/sub-YutaMouse33/ses-YutaMouse33-150218/ecephys/sub-YutaMouse33_ses-YutaMouse33-150218_events.tsv
-		/sub-YutaMouse33/ses-YutaMouse33-150219/ecephys/sub-YutaMouse33_ses-YutaMouse33-150219_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161010/ecephys/sub-YutaMouse57_ses-YutaMouse57-161010_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161013/ecephys/sub-YutaMouse57_ses-YutaMouse57-161013_events.tsv
 
 		41 more files with the same issue
 
 		condition
-		/sub-YutaMouse33/ses-YutaMouse33-150218/ecephys/sub-YutaMouse33_ses-YutaMouse33-150218_events.tsv
-		/sub-YutaMouse33/ses-YutaMouse33-150219/ecephys/sub-YutaMouse33_ses-YutaMouse33-150219_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161010/ecephys/sub-YutaMouse57_ses-YutaMouse57-161010_events.tsv
+		/sub-YutaMouse57/ses-YutaMouse57-161013/ecephys/sub-YutaMouse57_ses-YutaMouse57-161013_events.tsv
 
 		41 more files with the same issue
 
 		label
 		/sub-YutaMouse33/ses-YutaMouse33-150218/ecephys/sub-YutaMouse33_ses-YutaMouse33-150218_events.tsv
-
-		tags
-		/sub-YutaMouse33/ses-YutaMouse33-150219/ecephys/sub-YutaMouse33_ses-YutaMouse33-150219_events.tsv
-		/sub-YutaMouse33/ses-YutaMouse33-150223/ecephys/sub-YutaMouse33_ses-YutaMouse33-150223_events.tsv
-
-		59 more files with the same issue
 
 	Please visit https://neurostars.org/search?q=TSV_ADDITIONAL_COLUMNS_UNDEFINED for existing conversations about this issue.
 
@@ -77,20 +77,20 @@ the participant_id column found in the participants.tsv file.
 
 	[ERROR] TSV_VALUE_INCORRECT_TYPE A value in a column did not match the acceptable type for that column headers specified format.
 		session_id
-		/sub-YutaMouse20/sub-YutaMouse20_sessions.tsv - 'ses-YutaMouse20-140321'
-		/sub-YutaMouse23/sub-YutaMouse23_sessions.tsv - 'ses-YutaMouse23-140804'
+		/sub-YutaMouse56/sub-YutaMouse56_sessions.tsv - 'ses-YutaMouse56-160911'
+		/sub-YutaMouse55/sub-YutaMouse55_sessions.tsv - 'ses-YutaMouse55-160901'
 
 		14 more files with the same issue
 
 		duration
-		/sub-YutaMouse42/ses-YutaMouse42-151102/ecephys/sub-YutaMouse42_ses-YutaMouse42-151102_events.tsv - '-7798.642400000001'
 		/sub-YutaMouse57/ses-YutaMouse57-161010/ecephys/sub-YutaMouse57_ses-YutaMouse57-161010_events.tsv - '-1596.0487999999987'
+		/sub-YutaMouse42/ses-YutaMouse42-151102/ecephys/sub-YutaMouse42_ses-YutaMouse42-151102_events.tsv - '-7798.642400000001'
 
 	Please visit https://neurostars.org/search?q=TSV_VALUE_INCORRECT_TYPE for existing conversations about this issue.
 
 	[ERROR] INVALID_ENTITY_LABEL entity label doesn't match format found for files with this suffix
-		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_channels.json - entity: ses label: YutaMouse20-140321 pattern: [0-9a-zA-Z+]+
-		/sub-YutaMouse20/ses-YutaMouse20-140321/ecephys/sub-YutaMouse20_ses-YutaMouse20-140321_channels.tsv - entity: ses label: YutaMouse20-140321 pattern: [0-9a-zA-Z+]+
+		/sub-YutaMouse56/ses-YutaMouse56-160913/ecephys/sub-YutaMouse56_ses-YutaMouse56-160913_probes.tsv - entity: ses label: YutaMouse56-160913 pattern: [0-9a-zA-Z+]+
+		/sub-YutaMouse56/ses-YutaMouse56-160913/ecephys/sub-YutaMouse56_ses-YutaMouse56-160913_electrodes.json - entity: ses label: YutaMouse56-160913 pattern: [0-9a-zA-Z+]+
 
 		767 more files with the same issue
 
@@ -98,7 +98,7 @@ the participant_id column found in the participants.tsv file.
 
 
           Summary:                            Available Tasks:        Available Modalities:
-          868 Files, 457 kB                                           microephys           
+          868 Files, 439 kB                                           microephys           
           16 - Subjects 101 - Sessions                                                     
 
 	If you have any questions, please post on https://neurostars.org/tags/bids.
