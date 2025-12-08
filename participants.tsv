@@ -1,8 +1,7 @@
 participant_id	species
 sub-YutaMouse20	Mus musculus
 sub-YutaMouse23	Mus musculus
-sub-YutaMouse33	mouse
-sub-YutaMouse33	Mus musculus
+sub-YutaMouse33	mouse, Mus musculus
 sub-YutaMouse37	Mus musculus
 sub-YutaMouse38	Mus musculus
 sub-YutaMouse39	Mus musculus
