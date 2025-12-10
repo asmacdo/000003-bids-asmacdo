@@ -12,7 +12,7 @@
     "GeneratedBy": [
         {
             "Name": "nwb2bids",
-            "Version": "0.7.1.dev111+g2d2a282c5",
+            "Version": "0.5.1",
             "Description": "Tool to reorganize NWB files into a BIDS directory layout.",
             "CodeURL": "https://github.com/con/nwb2bids"
         }
