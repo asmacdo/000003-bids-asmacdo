@@ -1,7 +1,7 @@
 {
-  "nwb2bids_version": "v0.7.0-115-g8deea7e",
-  "nwb2bids_branch": "alternative_sanitization",
+  "nwb2bids_version": "v0.8.0-79-gb46a6f4",
+  "nwb2bids_branch": "add_sanitization",
   "limit": null,
-  "sessions_converted": 101,
+  "sessions_converted": 0,
   "total_sessions": 101
 }
