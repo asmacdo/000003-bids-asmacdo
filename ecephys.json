@@ -1,0 +1,7 @@
+{
+    "session_id": "A unique session identifier.",
+    "onset": "{\"Description\": \"Onset of the event, measured from the beginning of the acquisition.\", \"Units\": \"s\"}",
+    "duration": "{\"Description\": \"Duration of the event (measured from onset).\", \"Units\": \"s\"}",
+    "label": "{\"Description\": \"sleep state\"}",
+    "states": "{\"Description\": \"sleep states of animal\"}"
+}
