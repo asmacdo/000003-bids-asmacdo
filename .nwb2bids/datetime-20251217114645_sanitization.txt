@@ -1,0 +1,1 @@
+{"sanitization_config":{"SES_LABELS":false,"SUB_LABELS":false},"sanitization_file_path":"E:\\GitHub\\bids-dandisets\\work\\000003\\.nwb2bids\\datetime-20251217114645_sanitization.txt","original_participant_id":"YutaMouse20","original_session_id":"YutaMouse20-140327","sanitized_participant_id":"YutaMouse20","sanitized_session_id":"YutaMouse20-140327"}
