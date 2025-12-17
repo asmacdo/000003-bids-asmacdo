@@ -1,0 +1,3 @@
+{
+    "nwb_table": "{\"Description\": \"The name of the NWB table from which this event was extracted.\", \"HED\": {\"states\": \"Time-interval\"}, \"Levels\": {\"states\": \"The 'states' table in the NWB file.\"}}"
+}

@@ -1,0 +1,4 @@
+{
+    "epochs": "{\"Description\": \"experimental epochs\"}",
+    "nwb_table": "{\"Description\": \"The name of the NWB table from which this event was extracted.\", \"HED\": {\"epochs\": \"Time-block\", \"states\": \"Time-interval\"}, \"Levels\": {\"epochs\": \"The 'epochs' table in the NWB file.\", \"states\": \"The 'states' table in the NWB file.\"}}"
+}

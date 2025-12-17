@@ -1,0 +1,8 @@
+{
+    "error_run": "{\"Description\": \"description\"}",
+    "stim_run": "{\"Description\": \"description\"}",
+    "both_visit": "{\"Description\": \"description\"}",
+    "condition": "{\"Description\": \"description\"}",
+    "nwb_table": "{\"Description\": \"The name of the NWB table from which this event was extracted.\", \"HED\": {\"states\": \"Time-interval\", \"trials\": \"Experimental-trial\"}, \"Levels\": {\"states\": \"The 'states' table in the NWB file.\", \"trials\": \"The 'trials' table in the NWB file.\"}}",
+    "trials": "{\"Description\": \"experimental trials\"}"
+}
